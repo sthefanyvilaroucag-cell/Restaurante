@@ -1,0 +1,415 @@
+/* Variáveis de cores baseadas no Figma */
+:root {
+    --marrom-escuro: #322111;
+    --marrom-medio: #635447;
+    --marrom-botao: #3b2818;
+    --bege-claro: #e6e2de;
+    --cinza-rodape: #d9d9d9;
+    --texto-claro: #f5f5f5;
+    --texto-escuro: #2b1d12;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--marrom-medio);
+    color: var(--texto-claro);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Fontes manuscritas dos títulos */
+.titulo-cursivo {
+    font-family: 'Caveat', cursive;
+    font-size: 3rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.subtitulo-cursivo {
+    font-family: 'Caveat', cursive;
+    font-size: 2.3rem;
+    font-weight: 500;
+    margin: 25px 0 20px 0;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background-color: var(--marrom-escuro);
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 0 40px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: var(--texto-claro);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+    opacity: 0.75;
+}
+
+.btn-login {
+    position: absolute;
+    right: 40px;
+    background-color: #6b5d52;
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 25px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.btn-login:hover {
+    background-color: #7d6d60;
+}
+
+
+.hero {
+    height: 450px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.1) 50%, transparent 100%),
+                url('https://cdn.abrahao.com.br/base/b1b/c40/d05/apresentacao-de-pratos-e-bebidas-cafeteria.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+}
+
+.hero-content {
+    max-width: 340px;
+}
+
+.badge-novidade {
+    display: block;
+    font-size: 1.8rem;
+    color: #5c4e43;
+    font-weight: 300;
+    margin-bottom: -10px;
+}
+
+.hero-title {
+    font-family: 'Caveat', cursive;
+    font-size: 4.2rem;
+    line-height: 0.9;
+    color: #1f1712;
+    margin-bottom: 15px;
+}
+
+.hero-desc {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #2c221b;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.btn-comprar-hero {
+    background-color: var(--marrom-medio);
+    color: #fff;
+    border: none;
+    padding: 7px 30px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+/* ================= MAIS VENDIDOS ================= */
+.mais-vendidos {
+    padding: 40px 0 60px 0;
+}
+
+.filtros {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.btn-filtro {
+    background-color: var(--marrom-botao);
+    color: #e0d8d0;
+    border: none;
+    padding: 5px 22px;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.btn-filtro:hover,
+.btn-filtro.ativo {
+    background-color: #24170d;
+}
+
+.grid-produtos-5 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.card-produto img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+.card-produto h3 {
+    font-size: 0.85rem;
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+
+/* ================= PREÇOS E BOTÕES DOS CARDS ================= */
+.precos {
+    margin-bottom: 10px;
+}
+
+.linha-preco {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.72rem;
+    color: #e5ded8;
+    margin-bottom: 2px;
+}
+
+.btn-comprar,
+.btn-comprar-escuro {
+    background-color: var(--marrom-botao);
+    color: #fff;
+    border: none;
+    padding: 4px 18px;
+    border-radius: 5px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-comprar:hover,
+.btn-comprar-escuro:hover {
+    background-color: #1f140b;
+}
+
+/* ================= CUPONS DE DESCONTO ================= */
+.secao-cupons {
+    background-color: var(--bege-claro);
+    padding: 60px 0;
+    color: var(--texto-escuro);
+}
+
+.cupons-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.cupom-cards-wrapper {
+    position: relative;
+    width: 320px;
+    height: 230px;
+}
+
+.card-fundo-escuro {
+    width: 240px;
+    height: 200px;
+    background-color: var(--marrom-escuro);
+    border-radius: 22px;
+}
+
+.card-cupom-frente {
+    position: absolute;
+    top: 35px;
+    left: 55px;
+    width: 245px;
+    height: 185px;
+    background-color: var(--marrom-medio);
+    border-radius: 22px;
+    padding: 20px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cupom-sub {
+    font-family: 'Caveat', cursive;
+    font-size: 1.5rem;
+    margin-bottom: -8px;
+}
+
+.cupom-destaque {
+    font-family: 'Caveat', cursive;
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.cupom-premio {
+    font-size: 1.15rem;
+    font-weight: 400;
+}
+
+.card-cupom-frente small {
+    font-size: 0.72rem;
+    color: #e6dfd8;
+    margin-top: 3px;
+}
+
+.cupom-form-wrapper {
+    flex: 1;
+    padding-left: 40px;
+}
+
+.texto-escuro {
+    color: var(--texto-escuro);
+    margin-bottom: 35px;
+}
+
+.form-cupom {
+    display: flex;
+    gap: 20px;
+}
+
+.form-cupom input {
+    background-color: var(--marrom-medio);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    color: #fff;
+    width: 240px;
+    font-size: 0.85rem;
+}
+
+.form-cupom input::placeholder {
+    color: #dcd5ce;
+}
+
+.form-cupom button {
+    background-color: var(--marrom-medio);
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+
+.secao-menu {
+    padding: 50px 0 70px 0;
+}
+
+.divisor {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+    margin: 30px 0;
+}
+
+.grid-produtos-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 65px;
+}
+
+.card-menu h4 {
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.card-menu img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+
+.rodape {
+    background-color: var(--cinza-rodape);
+    color: var(--texto-escuro);
+    padding: 60px 0 80px 0;
+}
+
+.rodape-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.titulo-rodape {
+    font-family: 'Caveat', cursive;
+    font-size: 2.2rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.coluna-rodape p {
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #2b2623;
+}
+
+.coluna-rodape small {
+    font-size: 0.78rem;
+    color: #4f463f;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.circulo-social {
+    width: 35px;
+    height: 35px;
+    background-color: var(--marrom-medio);
+    border-radius: 50%;
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.circulo-social:hover {
+    transform: scale(1.1);
+}
+
+
+@media (max-width: 900px) {
+    .grid-produtos-5 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .grid-produtos-4 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    .cupons-layout, .rodape-grid {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+    .cupom-form-wrapper {
+        padding-left: 0;
+    }
+}

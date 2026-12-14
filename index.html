@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Ranzel - Menu</title>
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/styles/style.css">
+    <link rel="stylesheet" href="src/assets/images/">
+</head>
+<body>
+
+   
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="#menu">Menu</a>
+            <a href="#reservas">Reservas</a>
+            <a href="#cupons">Cupons</a>
+            <a href="#avaliacoes">Avaliações</a>
+        </nav>
+        <a href="#login" class="btn-login">Login</a>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge-novidade">novidade</span>
+            <h1 class="hero-title">Sorvete<br>com café</h1>
+            <p class="hero-desc">
+                O contraste perfeito entre o calor intenso do café expresso recém-extraído e a cremosidade gelada do sorvete cria uma experiência sensorial irresistível.
+            </p>
+            <button class="btn-comprar-hero">Comprar</button>
+        </div>
+    </section>
+
+
+    <section class="mais-vendidos">
+        <div class="container">
+            <h2 class="titulo-cursivo">Mais vendidos</h2>
+            
+            <div class="filtros">
+                <button class="btn-filtro ativo">Todos</button>
+                <button class="btn-filtro">Cafés</button>
+                <button class="btn-filtro">Doces</button>
+                <button class="btn-filtro">Salgados</button>
+            </div>
+
+            <div class="grid-produtos-5">
+              
+                <div class="card-produto">
+                    <img src="src/assets/images/mais1.svg" alt="Café americano">
+                    <h3>Café americano</h3>
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 5,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 9,00</span></div>
+                    </div>
+                    <button class="btn-comprar">Comprar</button>
+                </div>
+
+      
+                <div class="card-produto">
+                    <img src="src/assets/images/mais2.svg" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 9,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 13,00</span></div>
+                    </div>
+                    <button class="btn-comprar">Comprar</button>
+                </div>
+
+         
+                <div class="card-produto">
+                    <img src="src/assets/images/mais3.svg" alt="Macchiato">
+                    <h3>Macchiato</h3>
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 14,00</span></div>
+                    </div>
+                    <button class="btn-comprar">Comprar</button>
+                </div>
+
+              
+                <div class="card-produto">
+                    <img src="src/assets/images/mais4.svg" alt="White Mocha">
+                    <h3>White Mocha</h3>
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 14,00</span></div>
+                    </div>
+                    <button class="btn-comprar">Comprar</button>
+                </div>
+
+                <div class="card-produto">
+                    <img src="src/assets/images/mais5.svg" alt="Mocha">
+                    <h3>Mocha</h3>
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 16,00</span></div>
+                    </div>
+                    <button class="btn-comprar">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="cupons" class="secao-cupons">
+        <div class="container cupons-layout">
+        
+            <div class="cupom-cards-wrapper">
+                <div class="card-fundo-escuro"></div>
+                <div class="card-cupom-frente">
+                    <span class="cupom-sub">Cupom</span>
+                    <strong class="cupom-destaque">Pasqual</strong>
+                    <p class="cupom-premio">Cookie de nutella</p>
+                    <small>Em compras a partir de R$ 30,00</small>
+                </div>
+            </div>
+
+
+            <div class="cupom-form-wrapper">
+                <h2 class="titulo-cursivo texto-escuro">Cupons de desconto</h2>
+                <form class="form-cupom">
+                    <input type="text" placeholder="Digite o cupom">
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <main id="menu" class="secao-menu">
+        <div class="container">
+            <h2 class="titulo-cursivo">Menu</h2>
+            <hr class="divisor">
+
+          
+            <h3 class="subtitulo-cursivo">Bebidas Quentes</h3>
+            <div class="grid-produtos-4">
+                <div class="card-menu">
+                    <h4>Americano</h4>
+                    <img src="src/assets/images/img1.svg" alt="Americano">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 5,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 7,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 9,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Cappuccino</h4>
+                    <img src="src/assets/images/img2.svg" alt="Cappuccino">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 9,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 11,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 13,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Expresso Duplo</h4>
+                    <img src="src/assets/images/img3.svg" alt="Expresso Duplo">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 6,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 8,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 10,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Latte</h4>
+                    <img src="src/assets/images/img4.svg" alt="Latte">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 14,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Macchiato</h4>
+                    <img src="src/assets/images/img5.svg" alt="Macchiato">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 14,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Choco Belga</h4>
+                    <img src="src/assets/images/img6.svg" alt="Choco Belga">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 16,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Mocha</h4>
+                    <img src="src/assets/images/img7.svg" alt="Mocha">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 16,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>White Mocha</h4>
+                    <img src="src/assets/images/img8.svg" alt="White Mocha">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 14,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+            </div>
+
+            <hr class="divisor">
+
+            
+            <h3 class="subtitulo-cursivo">Bebidas Geladas</h3>
+            <div class="grid-produtos-4">
+                <div class="card-menu">
+                    <h4>Caramelo</h4>
+                    <img src="src/assets/images/img9.svg" alt="Caramelo">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 16,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Café com Avelã</h4>
+                    <img src="src/assets/images/img10.svg" alt="Café com Avelã">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 16,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 18,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Mocha Avelã</h4>
+                    <img src="src/assets/images/img11.svg" alt="Mocha Avelã">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 16,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 18,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Matcha</h4>
+                    <img src="src/assets/images/img12.svg" alt="Matcha">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 16,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Choco Belga</h4>
+                    <img src="src/assets/images/img13.svg" alt="Choco Belga">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 16,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 18,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Moranguinho</h4>
+                    <img src="src/assets/images/img14.svg" alt="Moranguinho">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 16,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Baunilha</h4>
+                    <img src="src/assets/images/img15.svg" alt="Baunilha">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 16,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Bisco cremoso</h4>
+                    <img src="src/assets/images/img24.svg" alt="Bisco cremoso">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Pequeno</span><span>R$ 14,00</span></div>
+                        <div class="linha-preco"><span>Médio</span><span>R$ 16,00</span></div>
+                        <div class="linha-preco"><span>Grande</span><span>R$ 18,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+            </div>
+
+            <hr class="divisor">
+
+          
+            <h3 class="subtitulo-cursivo">Salgados e doces</h3>
+            <div class="grid-produtos-4">
+                <div class="card-menu">
+                    <h4>Bolo de choco</h4>
+                    <img src="src/assets/images/img16.svg" alt="Bolo de choco">
+                    <div class="precos">
+                        <div class="linha-preco"><span>S. calda</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>C. calda</span><span>R$ 14,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Croissant</h4>
+                    <img src="src/assets/images/img17.svg" alt="Croissant">
+                    <div class="precos">
+                        <div class="linha-preco"><span>De choco</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>De frango</span><span>R$ 10,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Pão na chapa</h4>
+                    <img src="src/assets/images/img18.svg" alt="Pão na chapa">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Tradicional</span><span>R$ 8,00</span></div>
+                        <div class="linha-preco"><span>C. requeijão</span><span>R$ 10,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Pão de queijo</h4>
+                    <img src="src/assets/images/img19.svg" alt="Pão de queijo">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Tradicional</span><span>R$ 5,00</span></div>
+                        <div class="linha-preco"><span>C. goiabada</span><span>R$ 7,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Pão de batata</h4>
+                    <img src="src/assets/images/img20.svg" alt="Pão de batata">
+                    <div class="precos">
+                        <div class="linha-preco"><span>C. requeijão</span><span>R$ 9,00</span></div>
+                        <div class="linha-preco"><span>C. frango</span><span>R$ 9,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Misto quente</h4>
+                    <img src="src/assets/images/img21.svg" alt="Misto quente">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Tradicional</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>S. presunto</span><span>R$ 10,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Tortas</h4>
+                    <img src="src/assets/images/img22.svg" alt="Tortas">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Limão</span><span>R$ 12,00</span></div>
+                        <div class="linha-preco"><span>Morango</span><span>R$ 12,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+
+                <div class="card-menu">
+                    <h4>Brownie</h4>
+                    <img src="src/assets/images/img23.svg" alt="Brownie">
+                    <div class="precos">
+                        <div class="linha-preco"><span>Tradicional</span><span>R$ 10,00</span></div>
+                        <div class="linha-preco"><span>C. sorvete</span><span>R$ 14,00</span></div>
+                    </div>
+                    <button class="btn-comprar-escuro">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div class="coluna-rodape">
+                <h3 class="titulo-rodape">Nosso endereço</h3>
+                <p>Rua Ministro Roberto Cardoso Alves, 359</p>
+            </div>
+
+            <div class="coluna-rodape">
+                <h3 class="titulo-rodape">Funcionamento</h3>
+                <p>Seg. á sex : <small>de 10h ás 21h</small></p>
+                <p>Sábado : <small>de 10h ás 21h</small></p>
+                <p>Domingo : <small>de 10h ás 15h</small></p>
+            </div>
+
+            <div class="coluna-rodape">
+                <h3 class="titulo-rodape">Contatos</h3>
+                <p>telefone : <small>55+ (11) 96609-8744</small></p>
+                <p>e-mail : <small>caféranzel@gmail.com</small></p>
+                <p>Redes Sociais:</p>
+                <div class="icones-sociais">
+                    <a href="#" class="circulo-social" aria-label="Instagram"></a>
+                    <a href="#" class="circulo-social" aria-label="Facebook"></a>
+                    <a href="#" class="circulo-social" aria-label="WhatsApp"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
